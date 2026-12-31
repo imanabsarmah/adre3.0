@@ -2,7 +2,9 @@
 
 > Free, open-source preparation platform for the **Assam Direct Recruitment Examination (ADRE) 3rd Edition**
 
-🔗 **[Live Site → adre-prep.github.io](https://imanabsarmah.github.io/adre3.0/)**
+🔗 **[Live Site → imanabsarmah.github.io/adre3.0](https://imanabsarmah.github.io/adre3.0/)**
+
+> **Status (checked 31 December 2026):** the official ADRE 3.0 notification has not been released yet — no vacancy count, dates or application link is official until SLRC publishes the advertisement. The Chief Minister has said ADRE recruitment will begin in 2027. Pattern/syllabus here follow the last official cycle, ADRE 2.0 (2024).
 
 ---
 
@@ -10,11 +12,12 @@
 
 | Feature | Description |
 |---|---|
-| 🎯 **200+ MCQs** | All subjects with explanations — Assam GK, India GK, English, Maths, Reasoning, Social Studies |
+| 🎯 **237 MCQs** | All subjects with explanations — Assam GK, India GK, English, Maths, Reasoning, Social Studies |
 | 📋 **Exam Pattern** | All 5 paper types (Grade III & IV) with section-wise marks, duration, and marking scheme |
 | 📚 **Complete Syllabus** | Every topic listed, expandable accordion with exam-specific notes |
-| ⏱️ **Timed Mock Tests** | Quick Fire (30Q), Half Test (60Q), Full Mock (100Q) with countdown timer |
+| ⏱️ **Timed Mock Tests** | Quick Fire (30Q/30 min), Half Test (75Q/90 min), Full Mock (150Q/150 min) with countdown timer |
 | ⚖️ **Strategy Guide** | Negative marking math, guessing logic, section-wise time allocation |
+| ⚡ **Flashcards** | 62 flip cards for GK facts, formulas and key dates |
 | 💡 **Quick Facts** | Assam GK, India GK, Maths formulas for last-minute revision |
 | 📖 **Study Resources** | Recommended books and online resources for each subject |
 
@@ -45,7 +48,7 @@ That's it — it's a single `index.html` file, no build step required.
 
 ## Contributing
 
-Contributions are welcome! To add questions, edit `index.html` and add entries to the respective question array (`GK_QUESTIONS`, `SOCIAL_QUESTIONS`, `ENGLISH_QUESTIONS`, `REASONING_QUESTIONS`, `MATHS_QUESTIONS`).
+Contributions are welcome! To add questions, edit `index.html` and add entries to the respective question array (`GK_QUESTIONS`, `SOCIAL_QUESTIONS`, `ENGLISH_QUESTIONS`, `REASONING_QUESTIONS`, `MATHS_QUESTIONS`, `EXTRA_QUESTIONS`).
 
 **Question format:**
 ```js
@@ -72,7 +75,7 @@ Contributions are welcome! To add questions, edit `index.html` and add entries t
 | Mode | Offline OMR-based MCQ |
 | Negative Marking | ¼ (0.25) per wrong answer |
 | Languages | Assamese, Bengali, English, Bodo, Hindi |
-| Expected Vacancies (3.0) | 10,000–15,000 |
+| ADRE 3.0 vacancies | Not officially announced (as of 31 Dec 2026) |
 
 ---
 
@@ -82,4 +85,6 @@ This is a community-built study platform and is **not affiliated** with the Gove
 
 ---
 
-*Built with ❤️ for Assam aspirants · Free forever*
+Features: dark mode, question search, progress and best mock score saved on your device (localStorage), shareable section links (e.g. `#mock`).
+
+*Built with ❤️ for Assam aspirants · Free forever · Last updated 31 December 2026*
